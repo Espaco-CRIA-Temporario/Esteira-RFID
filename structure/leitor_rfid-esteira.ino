@@ -1,4 +1,3 @@
-
 // ESTEIRA COM LEITOR RFID + RELE JQC3F-5VDC-C + SERVO MOTOR - 1 Arduino
 // PN532 (SPI): SCK=13 MISO=12 MOSI=11 SS=10
 // Rele: IN=3 | Buzzer=8 | LED=7 | LED vermelho=9
